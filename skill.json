@@ -1,0 +1,23 @@
+{
+  "name": "computer-efficiency-skill",
+  "version": "1.0.0",
+  "description": "电脑运行效率助手核心技能 - 跨平台系统状态监控与安全优化",
+  "author": "xuehaizhong",
+  "entry": "SKILL.md",
+  "tags": [
+    "system-monitor",
+    "performance",
+    "optimization",
+    "macos",
+    "windows",
+    "linux",
+    "computer-efficiency"
+  ],
+  "platform": "all",
+  "dependencies": [
+    "qclaw-text-file",
+    "qclaw-cron-skill"
+  ],
+  "created": "2026-06-06",
+  "updated": "2026-06-06"
+}
